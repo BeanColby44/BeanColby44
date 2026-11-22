@@ -108,16 +108,6 @@
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=BeanColby44&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=BeanColby44&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
 ---
 ### 🚀 Senior Full Stack Software Engineer
 ### 💻 Full Stack | AI Engineering | Cloud & DevOps
