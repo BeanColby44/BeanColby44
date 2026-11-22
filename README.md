@@ -114,13 +114,10 @@
 
 **Building great software, solving real problems, and turning ideas into reality.**
 
-📍 Winter Park, Florida, USA  
 💼 7+ Years of Software Engineering Experience  
-🌎 Open to Remote Opportunities
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/colby-bean-922179449/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:colbybean321@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BeanColby44)
 
 ---
 <div align="center">
