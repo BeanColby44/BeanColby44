@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome+to+visit+Bean!!!;Technology+Enthusiast;Full+Stack+%26+Mobile+Engineer&center=true&width=600&height=50">
 </p>
 💫💫💫
-[Portfolio](https://colby-bean444.netlify.app/)
+[Portfolio](https://colbybean.vercel.app/)
 </div>
 
 # 🛠️ My Tech Stack
