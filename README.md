@@ -7,7 +7,7 @@
 </p>
 💫💫💫
 </div>
-[Portfolio](https://colbybean.vercel.app/)
+[Portfolio(https://colbybean.vercel.app/)]
 
 # 🛠️ My Tech Stack
 
