@@ -1,17 +1,18 @@
-
 <div align="center">
 
 # 👋 Hi, I'm Colby Bean!
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com/?lines=Welcome+to+visit+Bean!!!;Technology+Enthusiast;Full+Stack+%26+Mobile+Engineer&center=true&width=600&height=50">
 </p>
-💫💫💫
+
+💫💫💫 **[Portfolio](https://colbybean.vercel.app/)** 💫💫💫
+
 </div>
-[Portfolio(https://colbybean.vercel.app/)]
 
 # 🛠️ My Tech Stack
 
 ## 💻 Programming Languages
+
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
